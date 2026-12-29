@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f3e7d5">
+<title>Happy New Year, Nana ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap');
+:root{--paper:#f4e8d5;--ink:#50352f;--wine:#743c43;--rose:#d9a39b;--muted:#9b7567}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#ead9c2;color:var(--ink)}
+body{font-family:'Cormorant Garamond',Georgia,serif}
+.deck{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:22px 14px 86px;background:
+radial-gradient(ellipse at 15% 10%,rgba(255,255,255,.7),transparent 35%),
+radial-gradient(ellipse at 90% 90%,rgba(174,119,91,.15),transparent 40%),#ead9c2}
+.slide{display:none;width:min(100%,760px);min-height:min(820px,calc(100svh - 120px));background:var(--paper);position:relative;overflow:hidden;padding:clamp(24px,5vw,52px);border:1px solid #c7a98a;box-shadow:0 18px 60px #5b382b30}
+.slide.active{display:flex;flex-direction:column;animation:appear .55s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.slide:before{content:"";position:absolute;inset:12px;border:1px solid #d7bea0;pointer-events:none}
+.kicker{font:500 10px Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-align:center;margin:3px 0 20px}
+.script{font-family:'Great Vibes','Cormorant Garamond',cursive;color:var(--wine);font-weight:400}
+h1{font-size:clamp(48px,9vw,76px);line-height:1.02;text-align:center;margin:8px 0 12px}
+h2{font-size:clamp(38px,7vw,58px);line-height:1.05;text-align:center;margin:8px 0 18px}
+.sub{font-size:clamp(21px,4vw,27px);font-style:italic;text-align:center;color:#93685e;margin:0 0 20px}
+.photo-wrap{width:min(82%,440px);margin:12px auto 22px;padding:12px 12px 38px;background:#fffaf1;box-shadow:0 8px 22px #53392b25;transform:rotate(-1.3deg);border:1px solid #e3d2b9}
+.photo-wrap img{display:block;width:100%;height:clamp(230px,42vh,390px);object-fit:cover;object-position:center 35%}
+.photo-wrap.wide{width:min(92%,560px);transform:rotate(.7deg)}
+.photo-wrap.wide img{height:clamp(220px,40vh,350px);object-position:center}
+.caption{text-align:center;color:#9a7669;font-size:17px;font-style:italic;margin-top:-22px;margin-bottom:18px}
+.copy{font-size:clamp(21px,3.5vw,27px);line-height:1.38;text-align:center;max-width:590px;margin:10px auto}
+.copy p{margin:0 0 14px}
+.ornament{text-align:center;color:#a14f50;font-size:24px;letter-spacing:.35em;margin:12px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:20px auto 0;padding:13px 24px;border:1px solid #a66c65;background:#7a4148;color:#fff8ed;text-decoration:none;font:500 11px Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:.2s}
+.btn:hover{background:#5e3038;transform:translateY(-2px)}
+.center{align-items:center;justify-content:center}
+.page-no{position:absolute;bottom:20px;left:0;right:0;text-align:center;font:10px Montserrat,sans-serif;letter-spacing:.18em;color:#a88973}
+.small-heart{color:#a34c4b}
+.ticket{display:inline-block;margin:0 auto 12px;padding:7px 15px;border:1px dashed #b68b75;color:#8c6259;font:10px Montserrat,sans-serif;letter-spacing:.2em}
+.newyear-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:min(100%,560px);margin:10px auto 18px;align-items:center}.newyear-gallery .polaroid{background:#fffaf1;padding:8px 8px 22px;box-shadow:0 6px 18px #53392b25;border:1px solid #e3d2b9}.newyear-gallery .polaroid:first-child{transform:rotate(-2deg)}.newyear-gallery .polaroid:nth-child(2){transform:rotate(2deg)}.newyear-gallery .polaroid:nth-child(3){transform:rotate(-1deg)}.newyear-gallery .polaroid:nth-child(4){transform:rotate(2deg)}.newyear-gallery .polaroid:last-child{transform:rotate(-1deg)}.newyear-gallery img{display:block;width:100%;height:clamp(125px,20vh,190px);object-fit:cover}.newyear-gallery .polaroid:last-child img{height:clamp(125px,20vh,190px)}
+.note-photo-collage{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;max-width:520px;margin:0 auto 24px;align-items:start}
+.note-polaroid{background:#fffaf1;padding:6px 6px 16px;border:1px solid #e3d2b9;box-shadow:0 5px 14px #53392b22}
+.note-polaroid img{display:block;width:100%;height:clamp(95px,15vh,145px);object-fit:cover;object-position:center}
+.note-polaroid.p1{grid-column:1 / span 2;transform:rotate(-3deg)}
+.note-polaroid.p2{grid-column:3 / span 2;transform:rotate(2deg);margin-top:10px}
+.note-polaroid.p3{grid-column:5 / span 2;transform:rotate(-2deg)}
+.note-polaroid.p4{grid-column:2 / span 2;transform:rotate(2deg);margin-top:-5px}
+.note-polaroid.p5{grid-column:4 / span 2;transform:rotate(-2deg);margin-top:5px}.note-photo-collage.single-photo{display:flex;justify-content:center}.note-photo-collage.single-photo .note-polaroid{width:min(72%,340px);transform:rotate(-2deg)}.note-photo-collage.single-photo img{height:clamp(180px,30vh,270px)}
+@media(max-width:520px){
+ .note-photo-collage{gap:6px;margin-bottom:18px}
+ .note-polaroid{padding:4px 4px 12px}
+ .note-polaroid img{height:clamp(82px,12vh,112px)}
+}
+.note-paper{background:#f8eedf;border:1px solid #d4b998;padding:clamp(20px,4vw,38px);box-shadow:inset 0 0 35px #b78e6420;max-width:610px;margin:8px auto 0}
+.note-paper p{font-size:clamp(20px,3.5vw,25px);line-height:1.43;font-style:italic;margin:0 0 16px}
+.note-paper .salute{font-family:'Great Vibes',cursive;font-size:clamp(36px,7vw,50px);line-height:1.2;color:var(--wine);text-align:center;margin-bottom:20px}
+.note-paper .signoff{text-align:center;color:var(--wine);margin:22px 0 0}
+.controls{position:fixed;bottom:0;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:18px;padding:12px;background:linear-gradient(transparent,#ead9c2 35%)}
+.nav{border:1px solid #a77a6b;background:#f8efdf;color:#6c4140;padding:10px 16px;font:500 10px Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.nav:disabled{opacity:.35;cursor:default}
+.dots{display:flex;gap:7px;align-items:center}
+.dot{width:7px;height:7px;border-radius:50%;background:#c5a28c;border:0;padding:0;cursor:pointer}
+.dot.active{background:#7a4148;transform:scale(1.35)}
+@media(max-width:520px){
+ .deck{padding:12px 9px 82px}
+ .slide{min-height:calc(100svh - 104px);padding:26px 20px}
+ .slide:before{inset:8px}
+ .photo-wrap{width:88%;padding:9px 9px 28px}
+ .photo-wrap img{height:clamp(210px,34vh,310px)}
+ .copy{line-height:1.32}
+ .note-paper{padding:20px 17px}
+ .controls{gap:10px}
+ .nav{padding:10px 12px}
+}
+@media(prefers-reduced-motion:reduce){.slide.active{animation:none}*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="deck" aria-live="polite">
+  <section class="slide active center" data-slide="0">
+    <div class="kicker">A little New Year surprise · 2027</div>
+    <div class="ornament">♡ &nbsp; ✿ &nbsp; ♡</div>
+    <h1 class="script">Hey, Bujjulu ❤️</h1>
+    <p class="sub">A little something, just for you...</p>
+    <div class="photo-wrap">
+      <img src="assets/opening.jpg" alt="Nana smiling in a black traditional outfit">
+    </div>
+    <p class="copy">Some moments deserve a little space of their own.<br>So, here's one for you.</p>
+    <button class="btn next">Open my little letter <span>→</span></button>
+    <div class="page-no">01 / 05</div>
+  </section>
+
+  <section class="slide center" data-slide="1">
+    <div class="kicker">A few things I adore</div>
+    <h2 class="script">Something I Adore 🌙</h2>
+    <div class="photo-wrap">
+      <img src="assets/admiration.jpg" alt="Nana outdoors in a yellow shirt">
+    </div>
+    <div class="copy">
+      <p><em>How can someone look this good?</em></p>
+      <p>One of my favourite versions of you… that sunshine, that little pose, the glasses, and the way you carry yourself.</p>
+      <p>I hope you get to see yourself through my eyes at least once. You really are something special to me.</p>
+    </div>
+    <div class="ornament">♡ &nbsp; My Moon &nbsp; ♡</div>
+    <button class="btn next">A memory →</button>
+    <div class="page-no">02 / 05</div>
+  </section>
+
+  <section class="slide center" data-slide="2">
+    <div class="kicker">A day to remember</div>
+    <div class="ticket">NOVEMBER 21 · OUR FIRST MEET</div>
+    <h2 class="script">And finally… We Met ❤️</h2>
+    <div class="photo-wrap wide">
+      <img src="assets/first-meet.jpg" alt="Our first-meet selfie together">
+    </div>
+    <div class="copy">
+      <p>After all the endless conversations, plans, what-ifs, and so much waiting…</p>
+      <p><strong>We finally met.</strong></p>
+      <p>It felt so real, so special, and exactly like a moment I've cherished for long. ❤️</p>
+    </div>
+    <button class="btn next">One last little note →</button>
+    <div class="page-no">03 / 05</div>
+  </section>
+
+  <section class="slide center" data-slide="3">
+    <div class="kicker">A fresh beginning · 2027</div>
+    <h2 class="script">Happy New Year, Nanaa! ✨</h2>
+    <div class="newyear-gallery" aria-label="A little collection of Nana's photos">
+      <div class="polaroid"><img src="assets/newyear-bike.jpg" alt="Nana sitting on his motorcycle"></div>
+      <div class="polaroid"><img src="assets/newyear-white-shirt.jpg" alt="Nana smiling under warm evening lights"></div>
+      <div class="polaroid"><img src="assets/newyear-beach.jpg" alt="Nana taking a mirror selfie"></div>
+      <div class="polaroid"><img src="assets/newyear-extra.jpg" alt="Nana smiling during a boat ride"></div>
+    </div>
+    <div class="copy">
+      <p>May 2027 bring you loads of happiness, good health, great success and countless reasons to smile.</p>
+      <p>May all your efforts turn into achievements, all your plans fall into place, and may the year be filled with exciting adventures, beautiful memories and wonderful surprises.</p>
+      <p>Wishing you the very best in everything you do.</p>
+      <p><strong>Have a fantastic year ahead, Nana! ❤️</strong></p>
+    </div>
+    <button class="btn next">One last little note →</button>
+    <div class="page-no">04 / 05</div>
+  </section>
+
+  <section class="slide" data-slide="4">
+    <div class="kicker">A little note from me to you</div>
+    <div class="note-paper">
+      <div class="note-photo-collage single-photo" aria-label="Nana's selected beach photo">
+        <div class="note-polaroid p1"><img src="assets/note-1.jpg" alt="Nana at the beach in sunglasses"></div>
+      </div>
+      <div class="salute">My Nanaa,<br>my Bangaram,<br>my Bujjuluu ♡</div>
+      <p>You probably have no idea how much you mean to me. ♡</p>
+      <p>Somewhere between our endless conversations, your silly talks, your smile, your little ways of caring and all those moments, you became someone very special to me. ♡</p>
+      <p>I don't know what the coming days have in store, but I'm genuinely glad our paths crossed. I hope life gives you every happiness you deserve, and I hope we get to make many more beautiful memories. ♡</p>
+      <p class="signoff">Stay the lovely person you are,<br>my Nanaa, Bangaram and Bujjuluu. ❤️</p>
+    </div>
+    <div class="page-no">05 / 05 · MADE WITH LOVE</div>
+  </section>
+</main>
+
+<div class="controls">
+  <button class="nav" id="prev" disabled>← Back</button>
+  <div class="dots" aria-label="Page navigation">
+    <button class="dot active" aria-label="Page 1"></button>
+    <button class="dot" aria-label="Page 2"></button>
+    <button class="dot" aria-label="Page 3"></button>
+    <button class="dot" aria-label="Page 4"></button>
+    <button class="dot" aria-label="Page 5"></button>
+  </div>
+  <button class="nav" id="next">Next →</button>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const dots=[...document.querySelectorAll('.dot')];
+const prev=document.getElementById('prev');
+const next=document.getElementById('next');
+let current=0;
+function show(n){
+ current=Math.max(0,Math.min(slides.length-1,n));
+ slides.forEach((s,i)=>s.classList.toggle('active',i===current));
+ dots.forEach((d,i)=>d.classList.toggle('active',i===current));
+ prev.disabled=current===0;
+ next.disabled=current===slides.length-1;
+ next.textContent=current===slides.length-1?'The End ♡':'Next →';
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+prev.addEventListener('click',()=>show(current-1));
+next.addEventListener('click',()=>show(current+1));
+document.querySelectorAll('.next').forEach(b=>b.addEventListener('click',()=>show(current+1)));
+dots.forEach((d,i)=>d.addEventListener('click',()=>show(i)));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1)});
+</script>
+</body>
+</html>
