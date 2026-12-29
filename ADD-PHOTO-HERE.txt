@@ -1,2 +1,0 @@
-When you have your first-meet photo, place a copy in this folder and name it exactly: first-meet.jpg
-The website will display it automatically. Keep index.html and the assets folder together.
